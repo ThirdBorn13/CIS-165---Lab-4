@@ -117,7 +117,6 @@ Match, no corrections
 
 All four AI-assisted tests matched the expected calculations. The assigned values and annual rate of 1.5 were restored in the final versions of both programs. Both programs were compiled and run separately without compiler warnings during AI-assisted testing.
 
-Independent verification: [Record the results of your own tests and confirm that you restored the original values and completed the final runs.]
 
 Code Explanations
 
